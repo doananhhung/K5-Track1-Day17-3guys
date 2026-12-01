@@ -221,7 +221,10 @@
 
 ### Đoàn Anh Hùng — 2A202603880
 
-1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?** *(Tự điền sau khi nghe lại bản ghi)*
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**
+   - *Điểm trái giả thuyết về khâu khó nhất*: Mình nhận thấy các trưởng nhóm thật sự không gặp khó khăn trong việc ghi chép các đầu việc lớn cần hoàn thành, mà gặp khó khăn khi chia nhỏ và phân chia công việc cho các thành viên.
+   - *Về lý do trễ hạn*: Bài học trên lớp bận quá nên hoàn toàn có thể quên được chứ không hẳn là không có đủ thời gian để làm deadline đã giao; cần một cơ chế nhắc deadline liên tục (không chỉ một lần) và chọn thời điểm nhắc phù hợp.
+   - *Về hậu quả thực tế*: Nhóm trưởng là người đứng mũi chịu sào, rất áp lực khi không hoàn thành được đúng tiến độ mà mentor hoặc sếp đã đề ra.
 2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?** *(Tự điền sau khi nghe lại bản ghi)*
 3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?** *(Tự điền sau khi nghe lại bản ghi)*
 
