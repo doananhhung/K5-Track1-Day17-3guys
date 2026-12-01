@@ -191,7 +191,7 @@
 2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?** *(Tự điền sau khi nghe lại bản ghi)*
 3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?** *(Tự điền sau khi nhóm họp Chặng 4)*
 
-### *(Thành viên 3 — Chờ cập nhật)* — *(Mã học viên)*
+### Nguyễn Hoàng Anh — 2A202603385
 
 1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?** *(Tự điền sau khi nghe lại bản ghi)*
 2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?** *(Tự điền sau khi nghe lại bản ghi)*
@@ -203,12 +203,10 @@
 
 - **Thành viên sử dụng**: Đoàn Anh Hùng (`2A202603880`) — *(sẽ cập nhật thêm nếu các thành viên khác có dùng AI ở các chặng sau)*.
 - **AI đã giúp gì**:
-  - Hỗ trợ dựng bảng quản lý tiến độ nhóm trên Google Sheets (4 tab đồng bộ công thức).
   - Thảo luận từng mục để diễn đạt lại khung Chặng 1 (`Solution → Change → Actor → Situation & Job → Pain → Evidence`) và rà soát câu hỏi dẫn dắt theo *The Mom Test* ở Chặng 2.
   - Chuẩn hóa định dạng Markdown và đẩy tài liệu Chặng 1–2 lên repo nhóm.
 - **Điểm AI sai / hời hợt và cách nhóm đã tự sửa**:
-  1. **Chia việc ban đầu rối và khó nhìn**: AI đề xuất chia vai trò `Lead nhóm` theo từng mảng M1–2 / M3–4 / M5–6 gây khó theo dõi → Thành viên yêu cầu bỏ phần Lead nhóm, đổi lại quy trình phẳng hơn: thống nhất Case chung từ đầu, mỗi người tự làm riêng rồi mới hội tụ chốt chung.
-  2. **Giả định hời hợt về cách làm hiện tại ở Mục 4 (Situation & Job)**: AI ban đầu tự suy đoán rằng người dùng chỉ nhắn thường vào nhóm chat nên tin nhắn phân việc bị trôi mất → Đoàn Anh Hùng bác bỏ vì không sát thực tế (thực tế thường **gửi tin nhắn phân việc rồi ghim**, hoặc **gửi link Google Docs phân việc rồi ghim**), yêu cầu viết lại đúng tình huống hiện tại và xây dựng lại **Pain A vs. Pain B** xoay quanh ma sát tự tổng hợp + tính thụ động của bản ghi tĩnh so với sự trì hoãn/cả nể của con người.
-  3. **Khung thời gian tuyển interviewee quá hẹp**: Bản nháp đầu của AI giữ nguyên mốc 7 ngày → Tự điều chỉnh mở rộng thành **trong vòng 14 ngày gần đây** để khả thi hơn khi tuyển người đúng tiêu chí thực tế mà vẫn nhớ rõ chi tiết cuộc họp.
-  4. **Đẩy quá nhanh cả chặng một lúc**: AI trả lời gộp toàn bộ Chặng 1 trong một lượt → Yêu cầu tách thảo luận và rà chốt lần lượt từng mục để kiểm soát logic.
+  1. **Giả định hời hợt về cách làm hiện tại ở Mục 4 (Situation & Job)**: AI ban đầu tự suy đoán rằng người dùng chỉ nhắn thường vào nhóm chat nên tin nhắn phân việc bị trôi mất → Đoàn Anh Hùng bác bỏ vì không sát thực tế (thực tế thường **gửi tin nhắn phân việc rồi ghim**, hoặc **gửi link Google Docs phân việc rồi ghim**), yêu cầu viết lại đúng tình huống hiện tại và xây dựng lại **Pain A vs. Pain B** xoay quanh ma sát tự tổng hợp + tính thụ động của bản ghi tĩnh so với sự trì hoãn/cả nể của con người.
+  2. **Khung thời gian tuyển interviewee quá hẹp**: Bản nháp đầu của AI giữ nguyên mốc 7 ngày → Tự điều chỉnh mở rộng thành **trong vòng 14 ngày gần đây** để khả thi hơn khi tuyển người đúng tiêu chí thực tế mà vẫn nhớ rõ chi tiết cuộc họp.
+  3. **Đẩy quá nhanh cả chặng một lúc**: AI trả lời gộp toàn bộ Chặng 1 trong một lượt → Yêu cầu tách thảo luận và rà chốt lần lượt từng mục để kiểm soát logic.
 - **Cam kết tuân thủ luật bài lab**: Không dùng AI để tạo dữ liệu phỏng vấn, bịa trích dẫn (quote), suy diễn chi tiết người dùng chưa nói, hay viết *Practice Reflection* thay cho việc tự nghe lại bản ghi.

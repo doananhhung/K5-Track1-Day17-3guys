@@ -6,4 +6,4 @@
 | :--- | :--- |
 | Đoàn Anh Hùng | 2A202603880 |
 | Nguyễn Quang Hiệp | 2A202603509 |
-| *(Chờ cập nhật thành viên 3)* | *(Chờ cập nhật)* |
+| Nguyễn Hoàng Anh | 2A202603385 |
