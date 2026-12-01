@@ -1,7 +1,7 @@
 # Lab ngày 17 — Problem Framing & Problem Interview (Nhóm 3guys)
 
 > [!NOTE]
-> **Trạng thái tài liệu**: Đã hoàn thành **Chặng 1 (Problem Hypothesis Brief)** và **Chặng 2 (Conversation Guide v1)**. Phần **Chặng 3 (Interview Records & Recordings)** và **Chặng 4 (Conversation Guide bản cuối + Practice Reflection)** sẽ được cập nhật sau khi các thành viên hoàn tất phỏng vấn thực tế.
+> **Trạng thái tài liệu**: Đã hoàn thành **Chặng 1 (Problem Hypothesis Brief)**, **Chặng 2 (Conversation Guide)**, **2/3 lượt phỏng vấn Chặng 3** (`P01 — 2A202603880`, `P02 — 2A202603509`) và khung tổng hợp **Mục 4 (Insight Summary)** từ dữ liệu P01–P02. Đang chờ bổ sung hồ sơ `P03 — 2A202603385`, `2A202603509-transcript.md` và phần tự viết **Mục 5 (Reflection)** của cả 3 thành viên trước khi chốt nộp bài.
 
 ---
 
@@ -116,10 +116,7 @@
 
 ---
 
-## 3. Conversation Guide
-
-> [!IMPORTANT]
-> **Phiên bản hiện tại: v1 (sau Chặng 2 — trước phỏng vấn)**. Sau khi hoàn tất Chặng 3, nhóm sẽ cập nhật mục này thành **Phiên bản cuối** và ghi rõ các điểm đã chỉnh sửa ở Chặng 4.
+## 3. Conversation Guide (Bản nhóm đã dùng để phỏng vấn)
 
 ### 3.1. Big 3 — Ba điều quan trọng nhất cần học
 
@@ -129,7 +126,7 @@
 | 2 | **Hậu quả thực tế & tần suất lặp (Consequence & Pattern)**: Trục trặc theo dõi sau họp đã từng gây hậu quả thật nào chưa, và có lặp lại ở nhiều buổi họp/dự án không? | Một tình huống cụ thể đã xảy ra kèm chi phí/hậu quả rõ (phải gánh việc phút chót, làm lại vì lệch ý, nộp trễ, họp lại) và mức độ lặp lại | Chưa từng gây hậu quả đáng kể (chỉ bất tiện nhỏ, sống chung được) hoặc chỉ là 1 sự cố cá biệt |
 | 3 | **Câu hỏi "đáng sợ" — Đối đầu Pain A vs. Pain B**: Khi xảy ra sót/trễ việc hoặc phải đi giục từng người, gốc rễ là do ghi thiếu / bản ghim tĩnh dễ bị quên (Pain A), hay do đã ghi rất rõ nhưng thành viên vẫn trì hoãn / cả nể không chốt cứng (Pain B)? | Chi tiết sự cố thật: lúc đó danh sách việc đã ghi rõ tên + hạn chưa? Thành viên có đọc không? Vì sao việc vẫn trễ/sót? | Phần lớn sự cố xảy ra dù danh sách việc & hạn đã ghi rõ và đã ghim (nguyên nhân nằm ở ưu tiên/trì hoãn/cả nể — Pain B) → bác bỏ Pain A và đổi hướng |
 
-### 3.2. Kịch bản phỏng vấn (Conversation Guide v1)
+### 3.2. Kịch bản phỏng vấn đã sử dụng
 
 - **Tiêu chí tuyển người**: Chúng tôi cần nói chuyện với người đã **họp nhóm online (học hoặc làm việc) rồi sau đó phải theo dõi ai làm việc gì** trong vòng **14** ngày gần đây.
 - **Recruitment check** *(chỉ để sàng lọc, không tính là evidence chính)*:
@@ -141,7 +138,7 @@
 
 **Big 3 Questions:**
 
-| STT | Điều cần học | Câu hỏi sẽ dùng |
+| STT | Điều cần học | Câu hỏi đã dùng |
 | :---: | :--- | :--- |
 | 1 | Cách ghi nhận & theo dõi thực tế (Workaround & Ma sát) | *"Từ lúc buổi họp đó vừa kết thúc cho tới những ngày sau đó, bạn đã làm cụ thể những bước gì để chốt lại ai làm việc gì và theo dõi xem mọi người làm tới đâu? Trong các bước đó, chỗ nào làm bạn thấy mất công hoặc vướng nhất?"* |
 | 2 | Hậu quả thực tế & tần suất lặp (Consequence & Pattern) | *"Trong lần họp đó — hoặc một lần họp nhóm gần đây nhất có trục trặc — đã có lúc nào đầu việc bị sót, làm lệch ý hoặc sát hạn mới phát hiện ra chưa? Lúc đó chuyện gì xảy ra tiếp theo và gây ảnh hưởng gì cho bạn hoặc cả nhóm?"* |
@@ -172,41 +169,84 @@
 - [x] Story opener đã neo trực tiếp vào *"lần gần nhất"*.
 - [x] Ba câu hỏi chính nối trực tiếp 1–1 với Big 3.
 - [x] Có câu hỏi *"đáng sợ"* (Câu 3) có thể làm giả thuyết Pain A yếu đi / chuyển sang Pain B.
-- [ ] Xác nhận interviewee đạt tiêu chí tuyển 14 ngày trước khi phỏng vấn (Chặng 3).
-- [ ] Phân công đủ 3 người ngoài nhóm và lưu tên + liên lạc phục vụ thử prototype ngày 19 (Chặng 3).
+- [ ] Xác nhận đủ 3 interviewee đạt tiêu chí tuyển 14 ngày *(đã đạt: `P01`, `P02`; đang chờ: `P03`)*.
+- [ ] Lưu tên & thông tin liên lạc đủ 3 người ngoài nhóm cho thử prototype ngày 19 *(đã có: `P01`, `P02`; đang chờ: `P03`)*.
+
+### 3.4. Điều chỉnh đề xuất cho fieldwork tiếp theo (rút ra sau P01 & P02)
+
+1. **Tách riêng `Recruitment check` và ép neo bối cảnh ở `Story opener`**: Hỏi rõ *môn/dự án gì, cách đây mấy hôm, mấy người* và kích hoạt ngay phản xạ **Anchor** nếu user mở đầu bằng *"Thường thì..."* (khắc phục lỗi chưa neo sự kiện cụ thể ở `P01`, `P02`).
+2. **Tách câu hỏi ghép thành câu đơn & giữ im lặng 3–5 giây**: Không liệt kê sẵn kịch bản/đáp án và không chêm câu đóng *"...đúng không?"* khi user ngập ngừng (khắc phục các mốc `P01: 01:33, 02:23, 02:51` và `P02: 02:58, 03:37, 04:32`).
+3. **Bổ sung 3 câu probe mũi nhọn**: Hỏi cụ thể *tên công cụ đang dùng*, *cách chia việc & ước lượng thời gian* (`P01`), và *mốc kiểm tra tiến độ giữa chừng trước deadline* (`P02`).
+4. **Siết chuẩn lời mở đầu & hỏi dữ kiện ở Câu 3**: Nói đủ *trò chuyện ~15 phút* và *không chia sẻ công khai*; đổi Câu 3 sang hỏi dữ kiện quá khứ (lúc đó hạn đã ghi ở đâu, thành viên kể lý do cụ thể gì) thay vì hỏi quan điểm.
 
 ---
 
-## 4. Practice Reflection (Chặng 4 — Chờ cập nhật sau phỏng vấn)
+## 4. Insight Summary (Chặng 4)
+
+> [!IMPORTANT]
+> **Phạm vi dữ liệu hiện tại**: Tổng hợp bên dưới đang dựa trên **2/3 cuộc phỏng vấn** đã hoàn thành ([2A202603880-notes.md](./interview/2A202603880-notes.md) và [2A202603509-notes.md](./interview/2A202603509-notes.md)). Nhóm sẽ bổ sung dòng **Thành viên 3 (`P03`)** và cập nhật kết luận cuối ngay khi Nguyễn Hoàng Anh hoàn thành phỏng vấn.
+
+### 4.1. Bảng gom insight
+
+| Thành viên | Người dùng đã nói hoặc làm gì? (nguyên văn / hành vi đã xảy ra) | Nhóm hiểu điều đó nghĩa là gì? | Với giả thuyết của nhóm: ủng hộ / bác bỏ / chưa rõ |
+| :--- | :--- | :--- | :--- |
+| **Đoàn Anh Hùng** (`2A202603880`, phỏng vấn `P01` — Nguyễn Minh Quân) | - Tự ghi thủ công danh sách việc và gắn tên thành viên vào một công cụ theo dõi tiến độ, sau đó tự hỏi lại & đốc thúc (`00:40–00:46`, `01:10–01:36`).<br>- *"Thì cái công việc phức tạp nhất là ai làm việc gì và xác định nó làm trong khoảng bao lâu là hợp lý."* (`01:22–01:31`)<br>- *"Vì ghi thủ công nên là nhiều khi bài học trên lớp nó bận quá nên là có những thành viên là không bám sát được với cái lịch đã đề ra và bị lỡ mất cái kế hoạch ban đầu, thế là nó gây ảnh hưởng đến công việc của những người tiếp theo... khi họp với mentor thì hôm đấy đã bị phê bình rất nhiều."* (`01:56–02:21`)<br>- *"Lý do đấy chủ yếu là đấy, vì không nắm bắt được và không có một cái công cụ nào đấy để nhắc... để theo dõi sát sao được cái quá trình đấy nên là thành viên đã bị lỡ mất công việc."* (`02:44–03:00`) | Nỗi đau trọng tâm của người theo dõi không nằm ở việc tốc ký/tóm tắt nội dung nói trong buổi họp, mà nằm ở **khâu chia việc + ước lượng thời gian hợp lý** và **khó theo sát tiến độ khi thành viên bận lịch học**, gây trễ dây chuyền và bị mentor phê bình. | **Chưa rõ / Ủng hộ một phần** *(làm yếu ý "tốn công viết biên bản sau họp" của Pain A; ủng hộ phần "thiếu theo dõi/nhắc" của Pain A nhưng đồng thời có tín hiệu "bận lịch học" gần Pain B; cần lưu ý có câu đóng dẫn dắt ở `01:33`, `02:23`, `02:51`)* |
+| **Nguyễn Quang Hiệp** (`2A202603509`, phỏng vấn `P02` — Đào Hồng Thắng) | - *"Thường thì trước buổi họp là mình cũng có phân công các cái task cho các thành viên trong nhóm trước. Xong đó trong buổi họp thì mình sẽ dựa vào những cái mình viết trước đó thì mình sẽ phân chia các công việc cho các thành viên."* (`01:19–01:33`)<br>- *"Thường thì mình khi mà mình phân công cho các thành viên khác làm thì sau đó mình cũng sẽ không... không có một cái gì đó để theo dõi hay là check tiến độ của thành viên, mà khi mà gần đến hạn thì mình sẽ hỏi..."* (`02:01–02:15`)<br>- *"...bởi vì mình không phân chia deadline trong... trong một cái quãng thời gian... khi mà mình gần đến deadline mình hỏi các thành viên thì thường thì các thành viên sẽ làm được khá ít, bởi vì mọi người sẽ có xu hướng là gần đến deadline mới làm."* (`02:23–02:54`)<br>- *"Thường thì các thành viên cũng sẽ có những lúc mà làm lệch theo với những cái plan mà mình đưa ra... cũng sẽ có những người sẽ chưa rõ và sẽ cần phải hỏi lại."* (`03:21–03:36`) | Danh sách việc đã được chuẩn bị sẵn từ **trước** buổi họp (không phải vướng ở viết biên bản sau họp). Trục trặc phát sinh ở **khoảng trống giữa lúc giao việc và deadline cuối**: thiếu mốc kiểm tra trung gian cộng với thói quen trì hoãn sát hạn mới làm, kèm tình trạng làm lệch plan/chưa rõ yêu cầu. | **Ủng hộ mạnh nhánh cạnh tranh (Pain B) & làm yếu một phần Pain A** *(bác bỏ giả định khó ở khâu tóm tắt sau họp; ủng hộ ý thiếu cơ chế theo dõi thường xuyên nhưng nổi rõ hành vi "gần đến deadline mới làm" của Pain B; lưu ý `P02` chưa neo vào 1 buổi họp cụ thể)* |
+| **Nguyễn Hoàng Anh** (`2A202603385`, `P03`) | *(Chờ bổ sung nguyên văn câu nói / hành vi sau khi hoàn thành `interview/2A202603385-notes.md`)* | *(Chờ bổ sung)* | *(Chờ bổ sung)* |
+
+### 4.2. Đối chiếu với giả thuyết
+
+1. **Tình huống, hành vi hay cách xoay xở tạm nào lặp lại ở 2 người trở lên?**
+   - Cả 2/2 người (`P01`, `P02`) trong vai trò trưởng nhóm đều tự lập/chia danh sách việc thủ công, sau đó **không có cơ chế kiểm tra tiến độ trung gian** mà tự đi hỏi lại và đốc thúc từng thành viên khi có trục trặc hoặc gần tới hạn (`P01: 00:40–00:46`, `P02: 02:01–02:15`). Cả hai đều chịu hậu quả trực tiếp ở cấp độ cả nhóm (trì trệ dây chuyền và bị mentor phê bình ở `P01`; sát hạn nhóm trưởng phải làm nốt ở `P02`).
+2. **Giả thuyết nào (kể cả cách giải thích cạnh tranh ở Chặng 1) có bằng chứng ủng hộ? Giả thuyết nào bị bác bỏ, hoặc không ai nhắc tới?**
+   - **Không ai nhắc tới / bị làm yếu**: Phần giả định của **Pain A** cho rằng *việc tự ghi chép và tóm tắt biên bản sau buổi họp tốn công, dễ bỏ sót nội dung bàn luận* — cả `P01` và `P02` đều không nêu đây là nỗi đau chính (`P02` thậm chí soạn sẵn task từ trước cuộc họp).
+   - **Có bằng chứng ủng hộ một phần (Pain A)**: Ý *bản ghi tĩnh thiếu cơ chế theo dõi tiến độ thường xuyên / nhắc trước hạn* xuất hiện ở cả 2 người (`P01: 02:44–03:00`, `P02: 02:01–02:15`, `04:17–04:31`).
+   - **Có bằng chứng ủng hộ mạnh (Pain B — cách giải thích cạnh tranh)**: Yếu tố *xung đột tải công việc và thói quen trì hoãn sát hạn* xuất hiện tự phát ở cả 2 người (`P01`: *"bài học trên lớp nó bận quá"*; `P02`: *"mọi người sẽ có xu hướng là gần đến deadline mới làm"*).
+3. **Có điều gì bất ngờ, nằm ngoài giả thuyết ban đầu của nhóm không?**
+   - Hai điểm bất ngờ nằm ngoài giả định ban đầu về *tóm tắt cuộc họp*: (a) **Khâu chia việc cho đúng người và ước lượng thời gian hợp lý** được `P01` nêu là phức tạp nhất (`01:22–01:31`); (b) **Không chia mốc kiểm tra trung gian trước deadline cuối** và tình trạng **làm lệch plan / chưa rõ yêu cầu phải hỏi lại** dù đã có plan chuẩn bị trước (`P02`, `02:23–02:42`, `03:21–03:36`).
+4. **Điều gì vẫn chỉ là giả định, cần hỏi thêm hoặc thử ở ngày 19?**
+   - Chưa biết chính xác tên công cụ `P01`/`P02` đang dùng để ghi việc; chưa tách bạch được lúc trễ hạn thành viên thực sự *quên* hay *nhớ nhưng ưu tiên việc khác*; chưa phỏng vấn góc nhìn **thành viên nhận việc (Actor 2)** để kiểm chứng xem nhắc tiến độ giữa chừng có khiến họ làm sớm hơn không hay vẫn bị phớt lờ; và cần bổ sung dữ liệu từ `P03`.
+
+### 4.3. Insight Summary của nhóm
+
+- **Insight 1**: Điểm vướng lớn nhất của người điều phối không nằm ở việc tóm tắt nội dung họp mà nằm ở **khâu chia việc, ước lượng thời gian và khoảng trống theo dõi tiến độ giữa chừng** — bằng chứng: *"cái công việc phức tạp nhất là ai làm việc gì và xác định nó làm trong khoảng bao lâu là hợp lý"* (`P01`, `01:22–01:31`) và *"không có một cái gì đó để theo dõi hay là check tiến độ của thành viên, mà khi mà gần đến hạn thì mình sẽ hỏi"* (`P02`, `02:01–02:15`).
+- **Insight 2**: Việc chỉ chốt một deadline cuối không có mốc kiểm tra trung gian cộng hưởng với **lịch học bận và thói quen sát hạn mới làm** khiến vấn đề chỉ lộ ra khi đã sát giờ nộp — bằng chứng: *"khi mà mình gần đến deadline mình hỏi các thành viên thì thường thì các thành viên sẽ làm được khá ít, bởi vì mọi người sẽ có xu hướng là gần đến deadline mới làm"* (`P02`, `02:23–02:54`) và *"bài học trên lớp nó bận quá nên là có những thành viên là không bám sát được với cái lịch đã đề ra"* (`P01`, `01:56–02:06`).
+- **Insight 3**: Khi đầu việc bị trễ hoặc làm lệch kế hoạch sát hạn, hậu quả lan dây chuyền sang cả nhóm và dồn gánh nặng lên người điều phối — bằng chứng: *"gây ảnh hưởng đến công việc của những người tiếp theo... khi họp với mentor thì hôm đấy đã bị phê bình rất nhiều"* (`P01`, `02:06–02:21`) và *"có những lúc mà làm lệch theo với những cái plan mà mình đưa ra... thường thì mình sẽ phải tự làm nốt những cái phần đấy"* (`P02`, `03:21–03:54`).
+- **Giả thuyết của nhóm**: **Chưa đủ bằng chứng (và cần điều chỉnh trọng tâm Pain A)** — 2 cuộc phỏng vấn đầu chưa ủng hộ giả định *tốn công ghi biên bản sau họp*, chỉ ủng hộ một phần vế *thiếu cơ chế theo dõi tiến độ giữa chừng* đồng thời nổi rõ yếu tố *trì hoãn/xung đột lịch học* của Pain B (vẫn đang chờ dữ liệu `P03`, không kết luận *validated*).
+- **Ẩn số còn lại**: (1) Phỏng vấn `P03` có củng cố mẫu hình *thiếu theo dõi giữa chừng + trì hoãn sát hạn* hay mở ra nhánh mới; (2) Nếu chia nhỏ mốc kiểm tra trung gian kèm nhắc tiến độ, thành viên nhận việc (Actor 2) có thực sự phản hồi và làm sớm hơn không; (3) Mức độ chấp nhận hay e ngại quyền riêng tư nếu đưa công cụ ghi âm vào cuộc họp nhóm.
+
+---
+
+## 5. Reflection (Chặng 4 — Mỗi thành viên tự điền sau khi nghe lại bản ghi)
 
 ### Đoàn Anh Hùng — 2A202603880
 
-1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?** *(Tự điền sau khi nghe lại bản ghi)*
-2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?** *(Tự điền sau khi nghe lại bản ghi)*
-3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?** *(Tự điền sau khi nhóm họp Chặng 4)*
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?** *(Tự điền sau khi nghe lại bản ghi)*
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?** *(Tự điền sau khi nghe lại bản ghi)*
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?** *(Tự điền sau khi nghe lại bản ghi)*
 
 ### Nguyễn Quang Hiệp — 2A202603509
 
-1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?** *(Tự điền sau khi nghe lại bản ghi)*
-2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?** *(Tự điền sau khi nghe lại bản ghi)*
-3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?** *(Tự điền sau khi nhóm họp Chặng 4)*
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?** *(Tự điền sau khi nghe lại bản ghi)*
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?** *(Tự điền sau khi nghe lại bản ghi)*
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?** *(Tự điền sau khi nghe lại bản ghi)*
 
 ### Nguyễn Hoàng Anh — 2A202603385
 
-1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?** *(Tự điền sau khi nghe lại bản ghi)*
-2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?** *(Tự điền sau khi nghe lại bản ghi)*
-3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?** *(Tự điền sau khi nhóm họp Chặng 4)*
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?** *(Tự điền sau khi nghe lại bản ghi)*
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?** *(Tự điền sau khi nghe lại bản ghi)*
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?** *(Tự điền sau khi nghe lại bản ghi)*
 
 ---
 
-## 5. AI Support Log
+## 6. AI Support Log
 
-- **Thành viên sử dụng**: Đoàn Anh Hùng (`2A202603880`), Nguyễn Quang Hiệp (`2A202603509`) — *(sẽ cập nhật thêm nếu các thành viên khác có dùng AI ở các chặng sau)*.
+- **Thành viên sử dụng**: Đoàn Anh Hùng (`2A202603880`), Nguyễn Quang Hiệp (`2A202603509`) — *(sẽ cập nhật thêm nếu các thành viên khác có dùng AI ở các phần còn lại)*.
 - **AI đã giúp gì**:
   - Thảo luận từng mục để diễn đạt lại khung Chặng 1 (`Solution → Change → Actor → Situation & Job → Pain → Evidence`) và rà soát câu hỏi dẫn dắt theo *The Mom Test* ở Chặng 2.
   - Nghe lại tệp ghi âm thật của lượt phỏng vấn `2A202603880` (`03:07`) để chuyển giọng nói thành transcript nguyên văn cả hai bên (`interview/2A202603880-transcript.md`, không tóm tắt hay sửa ý), bóc tách trích dẫn nguyên văn (*exact quotes*) kèm mốc thời gian vào *Interview Record* (`interview/2A202603880-notes.md`, tách riêng *Facts* với *Diễn giải*) và chỉ ra các mốc thời gian interviewer bị dẫn dắt để tự nghe lại rút kinh nghiệm.
   - Nghe lại tệp ghi âm thật của lượt phỏng vấn `2A202603509` (`04:58`, `Hiệp pv Thắng.m4a`) để bóc tách trích dẫn nguyên văn (*exact quotes*) kèm mốc thời gian, hoàn thiện *Interview Record* (`interview/2A202603509-notes.md`, tách riêng *Facts* với *Diễn giải*), tạo `interview/2A202603509-recording-link.md` và chỉ ra các mốc chưa neo được sự kiện cụ thể / câu hỏi đóng để interviewer tự nghe lại rút kinh nghiệm cho Chặng 4.
-  - Chuẩn hóa định dạng Markdown và đẩy tài liệu lên repo nhóm.
+  - Tái cấu trúc `README.md` theo đúng khung 6 phần bản nộp cuối, tổng hợp khung **Mục 4 (Insight Summary)** dựa trên các trích dẫn nguyên văn đã có từ `P01` và `P02` (chừa phần `P03` và để trống toàn bộ **Mục 5 — Reflection** để từng thành viên tự viết), chuẩn hóa Markdown và đẩy lên repo nhóm.
 - **Điểm AI sai / hời hợt và cách nhóm đã tự sửa**:
   1. **Giả định hời hợt về cách làm hiện tại ở Mục 4 (Situation & Job)**: AI ban đầu tự suy đoán rằng người dùng chỉ nhắn thường vào nhóm chat nên tin nhắn phân việc bị trôi mất → Đoàn Anh Hùng bác bỏ vì không sát thực tế (thực tế thường **gửi tin nhắn phân việc rồi ghim**, hoặc **gửi link Google Docs phân việc rồi ghim**), yêu cầu viết lại đúng tình huống hiện tại và xây dựng lại **Pain A vs. Pain B** xoay quanh ma sát tự tổng hợp + tính thụ động của bản ghi tĩnh so với sự trì hoãn/cả nể của con người.
   2. **Khung thời gian tuyển interviewee quá hẹp**: Bản nháp đầu của AI giữ nguyên mốc 7 ngày → Tự điều chỉnh mở rộng thành **trong vòng 14 ngày gần đây** để khả thi hơn khi tuyển người đúng tiêu chí thực tế mà vẫn nhớ rõ chi tiết cuộc họp.
