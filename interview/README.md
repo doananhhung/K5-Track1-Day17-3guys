@@ -12,4 +12,4 @@ Mỗi thành viên nộp đúng lượt mình làm **interviewer** với 3 tệp
 | :--- | :--- | :--- | :--- | :--- |
 | Đoàn Anh Hùng | `2A202603880` | [2A202603880-notes.md](./2A202603880-notes.md) | [2A202603880-recording-link.md](./2A202603880-recording-link.md) | [2A202603880-transcript.md](./2A202603880-transcript.md) |
 | Nguyễn Quang Hiệp | `2A202603509` | [2A202603509-notes.md](./2A202603509-notes.md) | [2A202603509-recording-link.md](./2A202603509-recording-link.md) | [2A202603509-transcript.md](./2A202603509-transcript.md) |
-| Nguyễn Hoàng Anh | `2A202603385` | [2A202603385-notes.md](./2A202603385-notes.md) | *(Chờ nộp sau Chặng 3)* | *(Chờ nộp)* |
+| Nguyễn Hoàng Anh | `2A202603385` | [2A202603385-notes.md](./2A202603385-notes.md) | [2A202603385-recording-link.md](./2A202603385-recording-link.md) | [2A202603385-transcript.txt](./2A202603385-transcript.txt) |
