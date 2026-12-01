@@ -204,7 +204,8 @@
 - **Thành viên sử dụng**: Đoàn Anh Hùng (`2A202603880`) — *(sẽ cập nhật thêm nếu các thành viên khác có dùng AI ở các chặng sau)*.
 - **AI đã giúp gì**:
   - Thảo luận từng mục để diễn đạt lại khung Chặng 1 (`Solution → Change → Actor → Situation & Job → Pain → Evidence`) và rà soát câu hỏi dẫn dắt theo *The Mom Test* ở Chặng 2.
-  - Chuẩn hóa định dạng Markdown và đẩy tài liệu Chặng 1–2 lên repo nhóm.
+  - Nghe lại tệp ghi âm thật của lượt phỏng vấn `2A202603880` (`03:07`) để bóc tách trích dẫn nguyên văn (*exact quotes*) kèm mốc thời gian, sắp xếp vào bảng *Interview Record* (`interview/2A202603880-notes.md`, tách riêng *Facts* với *Diễn giải*) và chỉ ra các mốc thời gian interviewer bị dẫn dắt để tự nghe lại rút kinh nghiệm.
+  - Chuẩn hóa định dạng Markdown và đẩy tài liệu lên repo nhóm.
 - **Điểm AI sai / hời hợt và cách nhóm đã tự sửa**:
   1. **Giả định hời hợt về cách làm hiện tại ở Mục 4 (Situation & Job)**: AI ban đầu tự suy đoán rằng người dùng chỉ nhắn thường vào nhóm chat nên tin nhắn phân việc bị trôi mất → Đoàn Anh Hùng bác bỏ vì không sát thực tế (thực tế thường **gửi tin nhắn phân việc rồi ghim**, hoặc **gửi link Google Docs phân việc rồi ghim**), yêu cầu viết lại đúng tình huống hiện tại và xây dựng lại **Pain A vs. Pain B** xoay quanh ma sát tự tổng hợp + tính thụ động của bản ghi tĩnh so với sự trì hoãn/cả nể của con người.
   2. **Khung thời gian tuyển interviewee quá hẹp**: Bản nháp đầu của AI giữ nguyên mốc 7 ngày → Tự điều chỉnh mở rộng thành **trong vòng 14 ngày gần đây** để khả thi hơn khi tuyển người đúng tiêu chí thực tế mà vẫn nhớ rõ chi tiết cuộc họp.
