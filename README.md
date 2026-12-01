@@ -225,8 +225,11 @@
    - *Điểm trái giả thuyết về khâu khó nhất*: Mình nhận thấy các trưởng nhóm thật sự không gặp khó khăn trong việc ghi chép các đầu việc lớn cần hoàn thành, mà gặp khó khăn khi chia nhỏ và phân chia công việc cho các thành viên.
    - *Về lý do trễ hạn*: Bài học trên lớp bận quá nên hoàn toàn có thể quên được chứ không hẳn là không có đủ thời gian để làm deadline đã giao; cần một cơ chế nhắc deadline liên tục (không chỉ một lần) và chọn thời điểm nhắc phù hợp.
    - *Về hậu quả thực tế*: Nhóm trưởng là người đứng mũi chịu sào, rất áp lực khi không hoàn thành được đúng tiến độ mà mentor hoặc sếp đã đề ra.
-2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?** *(Tự điền sau khi nghe lại bản ghi)*
-3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?** *(Tự điền sau khi nghe lại bản ghi)*
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**
+   - *Câu hỏi giúp người dùng kể tình huống cụ thể*: *"Trong lần họp đó — hoặc một lần họp nhóm gần đây nhất có trục trặc — đã có lúc nào đầu việc bị sót, làm lệch ý hoặc sát hạn mới phát hiện ra chưa? Lúc đó chuyện gì xảy ra tiếp theo và gây ảnh hưởng gì cho bạn hoặc cả nhóm?"*
+   - *Chỗ đã dẫn dắt hoặc bỏ lỡ tín hiệu*: *(Chờ tự bổ sung sau khi nghe lại bản ghi)*
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**
+   - Nếu phỏng vấn lại, mình sẽ hỏi thêm **thành viên nhận việc trong nhóm**: *"Nếu bài trên trường bận quá hoặc bài trên trường làm các bạn quên đi deadline (có trường hợp này xảy ra không), hiện tại các bạn đang xử lý như thế nào? Tự đề xuất cách tốt hơn để xử lý."*
 
 ### Nguyễn Quang Hiệp — 2A202603509
 
