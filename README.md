@@ -234,9 +234,22 @@
 
 ### Nguyễn Quang Hiệp — 2A202603509
 
-1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?** *(Tự điền sau khi nghe lại bản ghi)*
-2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?** *(Tự điền sau khi nghe lại bản ghi)*
-3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?** *(Tự điền sau khi nghe lại bản ghi)*
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**
+   - *Điểm trái giả thuyết về khâu tổng hợp sau họp*: Ban đầu nhóm giả định người điều phối tốn nhiều công ghi chép và tóm tắt biên bản *sau* buổi họp (`Pain A`), nhưng thực tế `P02` thường **soạn sẵn danh sách task từ trước buổi họp** rồi đem vào họp để chia (`01:19–01:33`). Vấn đề không nằm ở việc tốc ký lại cuộc họp.
+   - *Khoảng trống theo dõi giữa chừng cộng hưởng với Pain B*: `P02` chỉ chốt một mốc deadline cuối mà không chia nhỏ mốc tiến độ theo từng quãng thời gian, cũng không có cơ chế theo dõi thường xuyên (`02:01–02:15`, `02:34–02:49`). Khi sát hạn mới hỏi thì thành viên thường mới làm được khá ít vì tâm lý *"mọi người sẽ có xu hướng là gần đến deadline mới làm"* (`02:45–02:54`) — đây là bằng chứng tự phát khá rõ nghiêng về cách giải thích cạnh tranh (`Pain B`).
+   - *Vấn đề làm lệch yêu cầu & gánh nặng cho trưởng nhóm*: Dù đã có plan đưa ra từ đầu, vẫn có thành viên làm lệch plan hoặc chưa rõ cần hỏi lại (`03:21–03:36`), và đến sát hạn thì nhóm trưởng thường phải tự làm nốt phần việc đó (`03:50–03:54`).
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**
+   - *Câu hỏi hiệu quả*: Hai câu hỏi mở về các bước chốt/theo dõi sau buổi họp (`01:40–01:59`) và điểm thấy mất công/vướng mắc (`02:16–02:22`) giúp `P02` tự kể rõ cách làm thực tế, việc không chia mốc tiến độ trung gian và xu hướng sát deadline mới làm (`02:01–02:54`).
+   - *Chỗ đã dẫn dắt hoặc bỏ lỡ tín hiệu*:
+     - **Chưa dùng phản xạ Anchor**: Ngay từ `01:19`, `P02` trả lời theo thói quen khái quát (*"Thường thì..."*, *"mọi người sẽ..."*), nhưng mình chưa chặn lại để neo vào **1 buổi họp và 1 sự cố cụ thể gần nhất** (dự án gì, khi nào, mấy người).
+     - **Câu hỏi dài, đóng và gợi ý sẵn đáp án**: Ở `02:58–03:19` mình liệt kê sẵn các kịch bản (*"sót"*, *"lệch"*, *"ngày cuối deadline mới phát hiện"*); ở `03:37–03:49` mình gợi ý thẳng đáp án hậu quả (*"tự mình phải làm nốt những cái phần đấy không?"*); và ở `04:32–04:41` mình hỏi quan điểm đóng (*"ý thức... hay hoàn toàn do không nhắc?"*) thay vì hỏi dữ kiện của một lần trễ hạn cụ thể.
+     - **Bỏ lỡ cơ hội probe sâu**: Khi `P02` nói *"viết trước đó"* (`01:28`) và *"có những người sẽ chưa rõ và sẽ cần phải hỏi lại"* (`03:31–03:36`), mình chưa hỏi tiếp công cụ đang dùng là gì, lưu/chia sẻ bản plan ra sao và lần gần nhất bị lệch plan diễn ra cụ thể như thế nào.
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**
+   - *Hỏi ai*: Bên cạnh nhóm trưởng có lịch họp online trong 14 ngày gần đây, mình muốn phỏng vấn thêm **thành viên trực tiếp nhận việc (Actor 2)** để kiểm chứng góc nhìn ngược lại: khi đã có plan/deadline mà vẫn sát hạn mới làm hoặc làm lệch, rào cản thực sự là do quên, do chưa rõ yêu cầu hay do ưu tiên việc khác.
+   - *Hỏi gì*:
+     - Bắt buộc neo vào **1 buổi họp gần nhất** ngay từ đầu (dự án nào, họp hôm nào, dùng công cụ gì lưu danh sách việc) và kích hoạt **Anchor** mỗi khi user nói *"thường thì..."*.
+     - Tách các câu hỏi dài thành từng câu hỏi mở ngắn, tránh gài sẵn phương án đáp án (*"...có phải tự làm nốt không?"*), kết hợp dùng *Probe bank* (*"Lúc đó chuyện gì xảy ra tiếp theo?"*, *"Lần gần nhất chuyện đó xảy ra là khi nào?"*).
+     - Đào sâu hơn về cách nhóm làm rõ yêu cầu lúc giao việc và liệu việc chia mốc kiểm tra giữa chừng có từng được thử chưa, kết quả ra sao.
 
 ### Nguyễn Hoàng Anh — 2A202603385
 
@@ -259,7 +272,7 @@
 - **AI đã giúp gì**:
   - Thảo luận từng mục để diễn đạt lại khung Chặng 1 (`Solution → Change → Actor → Situation & Job → Pain → Evidence`) và rà soát câu hỏi dẫn dắt theo *The Mom Test* ở Chặng 2.
   - Nghe lại tệp ghi âm thật của lượt phỏng vấn `2A202603880` (`03:07`) để chuyển giọng nói thành transcript nguyên văn cả hai bên (`interview/2A202603880-transcript.md`, không tóm tắt hay sửa ý), bóc tách trích dẫn nguyên văn (*exact quotes*) kèm mốc thời gian vào *Interview Record* (`interview/2A202603880-notes.md`, tách riêng *Facts* với *Diễn giải*), chỉ ra các mốc thời gian interviewer bị dẫn dắt để tự đối chiếu và rà diễn đạt câu hỏi quá khứ theo *The Mom Test* cho ý tưởng phỏng vấn lại ở Mục 5.
-  - Nghe lại tệp ghi âm thật của lượt phỏng vấn `2A202603509` (`04:58`, `Hiệp pv Thắng.m4a`) để bóc tách trích dẫn nguyên văn (*exact quotes*) kèm mốc thời gian, hoàn thiện *Interview Record* (`interview/2A202603509-notes.md`, tách riêng *Facts* với *Diễn giải*), tạo `interview/2A202603509-recording-link.md` và chỉ ra các mốc chưa neo được sự kiện cụ thể / câu hỏi đóng để interviewer tự nghe lại rút kinh nghiệm cho Chặng 4.
+  - Nghe lại tệp ghi âm thật của lượt phỏng vấn `2A202603509` (`04:58`, `Hiệp pv Thắng.m4a`) để chuyển giọng nói thành transcript nguyên văn cả hai bên (`interview/2A202603509-transcript.md`, không tóm tắt hay sửa ý), bóc tách trích dẫn nguyên văn (*exact quotes*) kèm mốc thời gian vào *Interview Record* (`interview/2A202603509-notes.md`, tách riêng *Facts* với *Diễn giải*), tạo `interview/2A202603509-recording-link.md` và chỉ ra các mốc chưa neo được sự kiện cụ thể / câu hỏi đóng để interviewer tự nghe lại rút kinh nghiệm cho Chặng 4.
   - Đối chiếu bản ghi và bản chép lời thật của lượt phỏng vấn `2A202603385` (`04:07`, `interview/2A202603385-transcipt.txt`) để bóc tách trích dẫn nguyên văn (*exact quotes*) kèm mốc thời gian, rà soát hoàn thiện *Interview Record* (`interview/2A202603385-notes.md`, tách riêng *Facts* với *Diễn giải*), tạo `interview/2A202603385-recording-link.md` và chỉ ra các mốc câu hỏi ghép / chưa neo sự kiện cụ thể để rút kinh nghiệm cho Chặng 4.
   - Tái cấu trúc `README.md` theo đúng khung 6 phần bản nộp cuối, tổng hợp khung **Mục 4 (Insight Summary)** dựa trên các trích dẫn nguyên văn đã có từ `P01` và `P02` (chừa phần `P03` và để trống toàn bộ **Mục 5 — Reflection** để từng thành viên tự viết), chuẩn hóa Markdown và đẩy lên repo nhóm.
 - **Điểm AI sai / hời hợt và cách nhóm đã tự sửa**:
