@@ -193,22 +193,34 @@
 
 ### Nguyễn Hoàng Anh — 2A202603385
 
-1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?** *(Tự điền sau khi nghe lại bản ghi)*
-2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?** *(Tự điền sau khi nghe lại bản ghi)*
-3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?** *(Tự điền sau khi nhóm họp Chặng 4)*
+1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
+   - Câu hỏi bám theo trình tự hành động sau cuộc họp (*"Từ lúc mà buổi họp đó kết thúc cho tới những ngày tiếp theo ấy thì là những cái việc mà bạn đã làm để kiểm tra và cũng như theo dõi tiến độ của từng thành viên khi bạn chia việc xong?"*, `01:18`) đã giúp `P03` kể rõ quy trình thực tế nhóm đang duy trì trong *Build Phase*: họp *Daily Standup* 15 phút mỗi ngày (mọi người gửi việc đã làm và cần làm) kết hợp 3 buổi *Meeting* vào Thứ Ba, Thứ Năm và Thứ Bảy hàng tuần (`01:25–02:00`).
+   - Tiếp đó, câu hỏi mở đào sâu nguyên nhân ở cuối buổi (*"Tập trung vào cái lần sai sót đấy thì khi mà cả nhóm trao đổi lại với nhau thì rốt cuộc mọi người nhận ra là cái nguyên nhân chính của việc sai sót đó là gì?"*, `02:40`) đã giúp `P03` tự bóc tách nguyên nhân gốc rễ từ phía trưởng nhóm: mô tả đầu việc chưa làm rõ từng người làm gì, phụ trách phần nào và dùng công cụ gì (`02:48–03:15`).
+
+2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
+   - **Hỏi chuẩn câu sàng lọc (Recruitment check)**: Mở đầu mình hỏi chệch thành *"trong một tuần gần đây"* thay vì **14 ngày** và bỏ sót cụm từ **"họp nhóm online"**, khiến câu chuyện chia việc bị lùi về đầu *Build Phase* (3–4 tuần trước) và chưa xác nhận rõ hình thức họp ngay trên bản ghi.
+   - **Dùng Story opener và phản xạ Anchor vào đúng 1 sự kiện**: Mình bỏ qua *Story opener* mà hỏi thẳng câu khái quát (*"Thường thì bạn sẽ gặp khó khăn gì..."*); đến khi `P03` xác nhận *"Em nghĩ là có rồi"* về lần gặp sai sót (`02:30`), mình chuyển ngay sang hỏi nguyên nhân chung thay vì dùng *Probe bank* để neo vào **1 lần sai sót cụ thể** (hôm đó ai làm sai phần nào, phát hiện lúc nào và tốn bao nhiêu công sửa lại).
+   - **Tránh câu hỏi ghép dài và không bỏ sót ý kiểm tra công cụ ghi nhận**: Ở Câu 1, việc gộp liền hai vế (*đã làm những bước gì* + *phần nào tốn công/khổ nhất*) khiến `P03` quên mất vế sau và phải hỏi lại *"Cái câu sau là, em hỏi là cái gì?"* (`02:00`); ở Câu 3, mình quên hỏi vế đầu (*"trước đó danh sách việc, tên người phụ trách và hạn chót đã được nhóm ghi lại rõ ràng ở đâu chưa?"*) nên bị thiếu dữ kiện nhóm lưu bản phân việc trên công cụ nào.
+
+3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?** *(Bản nháp đề xuất từ lượt phỏng vấn `P03` — sẽ chốt đồng bộ cùng cả nhóm lên Mục 3 ở Chặng 4)*
+   - **Tách Câu hỏi 1 (Big 3) thành 2 nhịp hỏi ngắn và hỏi rõ công cụ/thời điểm ghi việc**: Tránh câu hỏi ghép hai vế làm người nghe quên ý như ở `02:00`, đồng thời hỏi rõ bản phân công được ghi ở đâu (ghim chat, Docs, bảng task hay giao miệng) và lập từ trước, trong hay sau buổi họp.
+   - **Cài sẵn câu nhắc Anchor ngay tại Câu hỏi 2**: Bổ sung câu đào sâu bắt buộc khi user trả lời chung chung hoặc chỉ xác nhận ngắn (*"Kể giúp mình đúng 1 lần gần nhất chuyện đó xảy ra: hôm đó là đầu việc gì và nhóm đã xử lý tiếp ra sao?"*) để lấy được hậu quả/chi phí thực tế thay vì nhận định khái quát.
+   - **Mở rộng Câu hỏi 3 ("Câu hỏi đáng sợ") để kiểm tra thêm độ rõ của đặc tả đầu việc**: Thực tế ở `P03`, nhóm họp và báo cáo hàng ngày nhưng vẫn làm sai/thiếu do **mô tả công việc đầu vào (làm gì, phụ trách gì, dùng công cụ gì) chưa rõ**, nên Câu 3 cần kiểm tra cả *mức độ chi tiết của mô tả đầu việc lúc giao* bên cạnh việc đối chiếu quên hạn (`Pain A`) với trì hoãn (`Pain B`).
 
 ---
 
 ## 5. AI Support Log
 
-- **Thành viên sử dụng**: Đoàn Anh Hùng (`2A202603880`), Nguyễn Quang Hiệp (`2A202603509`) — *(sẽ cập nhật thêm nếu các thành viên khác có dùng AI ở các chặng sau)*.
+- **Thành viên sử dụng**: Đoàn Anh Hùng (`2A202603880`), Nguyễn Quang Hiệp (`2A202603509`), Nguyễn Hoàng Anh (`2A202603385`).
 - **AI đã giúp gì**:
   - Thảo luận từng mục để diễn đạt lại khung Chặng 1 (`Solution → Change → Actor → Situation & Job → Pain → Evidence`) và rà soát câu hỏi dẫn dắt theo *The Mom Test* ở Chặng 2.
   - Nghe lại tệp ghi âm thật của lượt phỏng vấn `2A202603880` (`03:07`) để bóc tách trích dẫn nguyên văn (*exact quotes*) kèm mốc thời gian, sắp xếp vào bảng *Interview Record* (`interview/2A202603880-notes.md`, tách riêng *Facts* với *Diễn giải*) và chỉ ra các mốc thời gian interviewer bị dẫn dắt để tự nghe lại rút kinh nghiệm.
   - Nghe lại tệp ghi âm thật của lượt phỏng vấn `2A202603509` (`04:58`, `Hiệp pv Thắng.m4a`) để bóc tách trích dẫn nguyên văn (*exact quotes*) kèm mốc thời gian, hoàn thiện *Interview Record* (`interview/2A202603509-notes.md`, tách riêng *Facts* với *Diễn giải*), tạo `interview/2A202603509-recording-link.md` và chỉ ra các mốc chưa neo được sự kiện cụ thể / câu hỏi đóng để interviewer tự nghe lại rút kinh nghiệm cho Chặng 4.
+  - Đối chiếu bản ghi và bản chép lời thật của lượt phỏng vấn `2A202603385` (`04:07`, `interview/2A202603385-transcipt.txt`) để bóc tách trích dẫn nguyên văn (*exact quotes*) kèm mốc thời gian, rà soát hoàn thiện *Interview Record* (`interview/2A202603385-notes.md`, tách riêng *Facts* với *Diễn giải*), tạo `interview/2A202603385-recording-link.md` và chỉ ra các mốc câu hỏi ghép / chưa neo được sự kiện cụ thể để rút kinh nghiệm cho Chặng 4.
   - Chuẩn hóa định dạng Markdown và đẩy tài liệu lên repo nhóm.
 - **Điểm AI sai / hời hợt và cách nhóm đã tự sửa**:
   1. **Giả định hời hợt về cách làm hiện tại ở Mục 4 (Situation & Job)**: AI ban đầu tự suy đoán rằng người dùng chỉ nhắn thường vào nhóm chat nên tin nhắn phân việc bị trôi mất → Đoàn Anh Hùng bác bỏ vì không sát thực tế (thực tế thường **gửi tin nhắn phân việc rồi ghim**, hoặc **gửi link Google Docs phân việc rồi ghim**), yêu cầu viết lại đúng tình huống hiện tại và xây dựng lại **Pain A vs. Pain B** xoay quanh ma sát tự tổng hợp + tính thụ động của bản ghi tĩnh so với sự trì hoãn/cả nể của con người.
   2. **Khung thời gian tuyển interviewee quá hẹp**: Bản nháp đầu của AI giữ nguyên mốc 7 ngày → Tự điều chỉnh mở rộng thành **trong vòng 14 ngày gần đây** để khả thi hơn khi tuyển người đúng tiêu chí thực tế mà vẫn nhớ rõ chi tiết cuộc họp.
   3. **Đẩy quá nhanh cả chặng một lúc**: AI trả lời gộp toàn bộ Chặng 1 trong một lượt → Yêu cầu tách thảo luận và rà chốt lần lượt từng mục để kiểm soát logic.
+  4. **Trộn lẫn suy diễn vào cột Facts ở bản nháp đầu `2A202603385-notes.md`**: Bản nháp đầu gộp cả nhận định suy diễn (*"tốn nhiều thời gian vì lịch họp dày đặc"*, *"áp lực tâm lý"*) vào bảng dữ kiện dù người tham gia thực tế nói buổi *Daily 15 phút* diễn ra *"nhanh nhanh thôi"* → Nguyễn Hoàng Anh đối chiếu lại với bản chép lời để loại bỏ chi tiết người dùng chưa nói và tách riêng bảng *Facts & Exact Quotes* khỏi mục *Diễn giải*.
 - **Cam kết tuân thủ luật bài lab**: Không dùng AI để tạo dữ liệu phỏng vấn, bịa trích dẫn (quote), suy diễn chi tiết người dùng chưa nói, hay viết *Practice Reflection* thay cho việc tự nghe lại bản ghi.
