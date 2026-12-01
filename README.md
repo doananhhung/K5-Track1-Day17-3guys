@@ -204,7 +204,7 @@
 - **Thành viên sử dụng**: Đoàn Anh Hùng (`2A202603880`), Nguyễn Quang Hiệp (`2A202603509`) — *(sẽ cập nhật thêm nếu các thành viên khác có dùng AI ở các chặng sau)*.
 - **AI đã giúp gì**:
   - Thảo luận từng mục để diễn đạt lại khung Chặng 1 (`Solution → Change → Actor → Situation & Job → Pain → Evidence`) và rà soát câu hỏi dẫn dắt theo *The Mom Test* ở Chặng 2.
-  - Nghe lại tệp ghi âm thật của lượt phỏng vấn `2A202603880` (`03:07`) để bóc tách trích dẫn nguyên văn (*exact quotes*) kèm mốc thời gian, sắp xếp vào bảng *Interview Record* (`interview/2A202603880-notes.md`, tách riêng *Facts* với *Diễn giải*) và chỉ ra các mốc thời gian interviewer bị dẫn dắt để tự nghe lại rút kinh nghiệm.
+  - Nghe lại tệp ghi âm thật của lượt phỏng vấn `2A202603880` (`03:07`) để chuyển giọng nói thành transcript nguyên văn cả hai bên (`interview/2A202603880-transcript.md`, không tóm tắt hay sửa ý), bóc tách trích dẫn nguyên văn (*exact quotes*) kèm mốc thời gian vào *Interview Record* (`interview/2A202603880-notes.md`, tách riêng *Facts* với *Diễn giải*) và chỉ ra các mốc thời gian interviewer bị dẫn dắt để tự nghe lại rút kinh nghiệm.
   - Nghe lại tệp ghi âm thật của lượt phỏng vấn `2A202603509` (`04:58`, `Hiệp pv Thắng.m4a`) để bóc tách trích dẫn nguyên văn (*exact quotes*) kèm mốc thời gian, hoàn thiện *Interview Record* (`interview/2A202603509-notes.md`, tách riêng *Facts* với *Diễn giải*), tạo `interview/2A202603509-recording-link.md` và chỉ ra các mốc chưa neo được sự kiện cụ thể / câu hỏi đóng để interviewer tự nghe lại rút kinh nghiệm cho Chặng 4.
   - Chuẩn hóa định dạng Markdown và đẩy tài liệu lên repo nhóm.
 - **Điểm AI sai / hời hợt và cách nhóm đã tự sửa**:
